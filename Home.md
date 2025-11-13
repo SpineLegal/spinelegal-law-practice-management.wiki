@@ -1,0 +1,2 @@
+Welcome to the spinelegal-law-practice-management wiki!
+SpineLegal transforms law firm operations with AI-driven automation, case management, and billing tools. Streamline workflows, boost productivity, and stay compliant — all in one LegalTech platform. 🌐 [Spinelegal](https://spinelegal.co.uk/)
